@@ -1,0 +1,164 @@
+/* Ella Pink's Personal Portfolio */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #49334d;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #ffc1dc, #e4d1ff);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 0;
+    color: #71345b;
+}
+
+h2 {
+    color: #86345f;
+    font-size: 28px;
+}
+
+h3 {
+    color: #71345b;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+nav a {
+    background-color: white;
+    color: #71345b;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: #71345b;
+    color: white;
+}
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #ead4e5;
+}
+
+/* Ella's profile */
+
+#home {
+    text-align: center;
+}
+
+#home img {
+    width: 220px;
+    height: 220px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ffc1dc;
+}
+
+/* Project cards */
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    flex: 1 1 280px;
+    background-color: #f8efff;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Skills */
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+#skills li {
+    background-color: #ffe0ed;
+    padding: 10px 18px;
+    border-radius: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #71345b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsive mobile design */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 34px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    .project-container {
+        flex-direction: column;
+    }
+}
